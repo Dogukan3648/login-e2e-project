@@ -1,3 +1,5 @@
+// Cypress E2E tests for the Login page
+
 describe("Login Form", () => {
   beforeEach(() => {
     cy.visit("http://localhost:5173");
@@ -12,7 +14,7 @@ describe("Login Form", () => {
     cy.get('button[type="submit"]').click();
 
     cy.url().should("include", "/success");
-    cy.contains("Login Successful!");
+    cy.contains("Login Successful!").should("be.visible");
   });
 
   it("shows validation errors and keeps button disabled", () => {
