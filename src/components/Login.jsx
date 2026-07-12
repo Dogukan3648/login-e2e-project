@@ -87,7 +87,9 @@ export default function Login() {
               />
 
               {errors.email && (
-                <p className="text-danger error-message">{errors.email}</p>
+                <p className="text-danger error-message" role="alert">
+                  {errors.email}
+                </p>
               )}
             </FormGroup>
 
